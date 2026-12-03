@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/abmdevx/url-shortner.git"
+    "url": "git+https://github.com/abmdevx/linkra.git"
   },
   "keywords": [
     "url-shortener",
@@ -22,7 +22,7 @@
     "nanoid"
   ],
   "type": "commonjs",
-  "homepage": "https://github.com/abmdevx/url-shortner#readme",
+  "homepage": "https://github.com/abmdevx/linkra#readme",
   "private": true,
   "devDependencies": {
     "concurrently": "^10.0.3"
