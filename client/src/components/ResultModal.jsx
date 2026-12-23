@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { Check, Copy, X } from "lucide-react";
+import AiDetails from "./AiDetails";
 
 export default function ResultModal({ result, apiUrl, onClose, onCopy }) {
-  const shortLink = `${apiUrl}/u/${result.shortUrl}`;
+  const shortLink = `${apiUrl}/u/${result.alias || result.shortUrl}`;
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
@@ -28,7 +29,7 @@ export default function ResultModal({ result, apiUrl, onClose, onCopy }) {
       }}
     >
       <section
-        className="card relative w-full max-w-md p-7 shadow-2xl shadow-black/50"
+        className="card relative max-h-full w-full max-w-md overflow-y-auto p-7 shadow-2xl shadow-black/50"
         role="dialog"
         aria-modal="true"
         aria-labelledby="result-title"
@@ -63,6 +64,8 @@ export default function ResultModal({ result, apiUrl, onClose, onCopy }) {
             {copied ? "Copied" : "Copy"}
           </button>
         </div>
+
+        <AiDetails link={result} />
       </section>
     </div>
   );

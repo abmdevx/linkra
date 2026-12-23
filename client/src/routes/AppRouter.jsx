@@ -117,7 +117,7 @@ export default function AppRouter() {
           result={result}
           apiUrl={apiUrl}
           onClose={() => setResult(null)}
-          onCopy={() => copyLink(result.shortUrl)}
+          onCopy={() => copyLink(result.alias || result.shortUrl)}
         />
       )}
     </AppLayout>
