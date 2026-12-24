@@ -15,6 +15,7 @@ icons and React Hot Toast for notifications.
 - **Shorten without an account:** paste a URL on the home page and get a short link in a result dialog
 - **One-click copy:** copy from the result dialog or from any row in your dashboard
 - **Accounts:** sign in and create-account screens that share one form, with clear error messages from the server
+- **AI smart links:** titles, summaries, tags and readable link names for signed-in users
 - **Personal dashboard:** every link you create while signed in, newest first, with the original URL and date
 - **Simple state:** two small React context providers (user and links), no extra state library
 - **Responsive:** works on phones, tablets and desktops, with a compact header on small screens
@@ -61,7 +62,7 @@ Set it before running `npm run build` when the app is deployed, so the short lin
 ```text
 src/
 ├── api/          # Axios helpers: client.js (token, API origin), auth.js, links.js
-├── components/   # LinkRow, ResultModal, ShortenCard
+├── components/   # AiDetails, LinkRow, ResultModal, ShortenCard
 ├── context/      # AuthContext (user and token) and LinkraContext (links and shortening)
 ├── hooks/        # useAuth, useLinkra, useNavigation
 ├── layout/       # AppLayout: header with logo and navigation
